@@ -1,0 +1,136 @@
+{
+  "users": {
+    "user_01": {
+      "display_name": "User One",
+      "email": "user1@test.com",
+      "role": "user",
+      "lastActive": "2026-02-04T12:00:00",
+      "status": "online"
+    },
+    "USER_UID_12345": {
+      "display_name": "Test User",
+      "email": "user@example.com",
+      "lastActive": 1739878845000,
+      "lastTestDate": "2026-02-18T11:00:45.000Z",
+      "lastTestCategory": "warehouse",
+      "lastTestScore": 3,
+      "lastTestTotal": 3,
+      "lastTestPercentage": "100.0",
+      "lastTestStatus": "Passed",
+      "testsTaken": 1
+    }
+  },
+  "Admin": {
+    "admin_01": {
+      "display_name": "Admin User",
+      "email": "admin123@gmail.com",
+      "role": "admin"
+    }
+  },
+  "UserManagement": {
+    "user_01": {
+      "isAccountActive": true,
+      "role": "user",
+      "canTakeTest": true,
+      "subscription": "free",
+      "registrationDate": "2026-02-01T10:00:00"
+    }
+  },
+  "categories": {
+    "salesman": {
+      "name": "Salesman",
+      "urduName": "سیلزمین",
+      "questionCount": 20,
+      "questions": {
+        "1": {
+          "id": 1,
+          "text": "ایک اچھے سیلز مین کی پہلی خوبی کیا ہونی چاہیے؟",
+          "englishText": "What should be the first quality of a good salesman?",
+          "options": ["اونچی آواز", "خوش اخلاقی", "غصہ", "خاموشی"],
+          "englishOptions": ["Loud voice", "Good manners", "Anger", "Silence"],
+          "correctAnswer": 1
+        },
+        "2": {
+          "id": 2,
+          "text": "کسٹمر کو بات کرتے ہوئے سب سے پہلے کیا کرنا چاہیے؟",
+          "englishText": "What should you do first when talking to a customer?",
+          "options": ["بیچ میں ٹوکنا", "اس کی بات مکمل سننا", "اپنی تعریف کرنا", "موبائل دیکھنا"],
+          "englishOptions": ["Interrupting", "Listening completely to them", "Praising yourself", "Checking mobile phone"],
+          "correctAnswer": 1
+        },
+        "3": {
+          "id": 3,
+          "text": "پروڈکٹ بیچنے کے لیے سب سے مؤثر طریقہ کیا ہے؟",
+          "englishText": "What is the most effective method for selling a product?",
+          "options": ["جھوٹ بول کر", "دھمکا کر", "فائدے بتا کر قائل کرنا", "زبردستی دینا"],
+          "englishOptions": ["By lying", "By threatening", "Convincing by explaining benefits", "By forcing"],
+          "correctAnswer": 2
+        },
+        "20": {
+          "id": 20,
+          "text": "کسٹمر سے last moment پر deal break ہو تو کیا کرنا چاہیے؟",
+          "englishText": "What should be done if deal breaks at last moment with customer?",
+          "options": ["لڑائی", "اسے برا بھلا کہنا", "وجہ سمجھ کر اگلے chance کے لیے relation maintain", "نمبر delete"],
+          "englishOptions": ["Fight", "Say bad things to them", "Understand reason and maintain relation for next chance", "Delete number"],
+          "correctAnswer": 2
+        }
+      }
+    },
+    "warehouse": {
+      "name": "Warehouse",
+      "urduName": "گودام",
+      "questionCount": 20,
+      "questions": [
+        {
+          "id": 1,
+          "text": "FIFO سسٹم کا مطلب ہے:",
+          "englishText": "FIFO system means:",
+          "options": ["پہلے آنے والا مال آخر میں نکلے", "پہلے آنے والا مال پہلے نکلے", "جو چاہے پہلے نکالو", "صرف خراب مال نکالو"],
+          "englishOptions": ["First in last out", "First in first out", "Take out whatever you want", "Take out only damaged goods"],
+          "correctAnswer": 1
+        },
+        {
+          "id": 2,
+          "text": "گودام میں نمی (Moisture) زیادہ ہو جائے تو سب سے پہلے کس چیز پر اثر پڑتا ہے؟",
+          "englishText": "If moisture increases in warehouse, what gets affected first?",
+          "options": ["فرش", "پیکنگ میٹریل", "دروازہ", "روشنیاں"],
+          "englishOptions": ["Floor", "Packing material", "Door", "Lights"],
+          "correctAnswer": 1
+        },
+        {
+          "id": 3,
+          "text": "اسٹیکنگ (مال چڑھانے) کی زیادہ اونچائی سے کیا خطرہ ہے؟",
+          "englishText": "What is the risk of excessive stacking height?",
+          "options": ["رفتار بڑھتی ہے", "جگہ کم لگتی ہے", "گر کر نقصان ہو سکتا ہے", "آسانی سے گن سکتے ہیں"],
+          "englishOptions": ["Speed increases", "Less space used", "May fall and cause damage", "Easy to count"],
+          "correctAnswer": 2
+        }
+      ]
+    },
+    "manufacturing": {
+      "name": "Manufacturing Officer",
+      "urduName": "مینوفیکچرنگ آفیسر",
+      "questionCount": 20,
+      "questions": [
+        {
+          "id": 1,
+          "text": "پیداوار شروع کرنے سے پہلے اہم کام کیا ہے؟",
+          "englishText": "What is important work before starting production?",
+          "options": ["مشینیں چلانا", "خام مال کی دستیابی اور کوالٹی چیک کرنا", "کارکنوں کو گھر بھیجنا", "شیڈول ختم کرنا"],
+          "englishOptions": ["Running machines", "Checking availability and quality of raw material", "Sending workers home", "Ending schedule"],
+          "correctAnswer": 1
+        },
+        {
+          "id": 2,
+          "text": "پراسیس کنٹرول کا مقصد کیا ہے؟",
+          "englishText": "What is the purpose of \"Process Control\"?",
+          "options": ["رفتار بڑھانا", "یکساں معیار برقرار رکھنا", "مزدور بدلنا", "شور کم کرنا"],
+          "englishOptions": ["Increase speed", "Maintain consistent quality", "Change workers", "Reduce noise"],
+          "correctAnswer": 1
+        }
+      ]
+    }
+  }
+ 
+      }
+  

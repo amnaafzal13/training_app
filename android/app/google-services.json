@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "237176168591",
+    "firebase_url": "https://haiderconsultant-default-rtdb.firebaseio.com",
+    "project_id": "haiderconsultant",
+    "storage_bucket": "haiderconsultant.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:237176168591:android:249331a277a3ef076710fa",
+        "android_client_info": {
+          "package_name": "com.haider"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "237176168591-0vks7f1fpleo9l04fkois98dqi82002v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.haider",
+            "certificate_hash": "a6e0be71742cc2efb423e933c9bb9d845589fcc0"
+          }
+        },
+        {
+          "client_id": "237176168591-g7hlmrhr27bit6vnfptjj8h8avo9219p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcflxPgsIhBvbWkwv7O_hM6JmRFhlgREI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "237176168591-g7hlmrhr27bit6vnfptjj8h8avo9219p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "237176168591-rerolkki2jqqv4mbgml227u2v03l41e3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.trainingApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
